@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: ordermanagementapi
+
+  datasource:
+    url: jdbc:postgresql://ep-little-firefly-abm1dozt-pooler.eu-west-2.aws.neon.tech/neondb?sslmode=require&channelBinding=require
+    driver-class-name: org.postgresql.Driver
+    username: neondb_owner
+    password: npg_zb5MHac2rBCm
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        "[format_sql]": true
